@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Abhishek | Developer Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#home" class="logo">AB<span>.</span></a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hi, I'm <span>Abhishek</span></h1>
+
+            <h2>I'm a <span id="typing">Web Developer</span></h2>
+
+            <p class="intro">
+                A passionate Computer Science Engineering student
+                interested in web development and technology.
+                I love learning new skills and building creative projects.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="profile-container">
+            <img src="profile.jpg"
+                 alt="Abhishek profile photo"
+                 class="profile-img"
+                 onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='flex';">
+
+            <div class="photo-fallback" id="photoFallback">
+                AB
+            </div>
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+
+        <h2 class="section-title">About <span>Me</span></h2>
+
+        <div class="about-content">
+            <p>
+                Hello! I'm VADALA ABHISHEK, a B.Tech Computer Science
+                and Engineering student.
+
+                I am passionate about technology, programming,
+                and creating attractive websites.
+
+                I am currently learning HTML, CSS and JavaScript
+                and improving my development skills by building projects.
+            </p>
+
+            <div class="about-info">
+                <p><strong>Name:</strong> VADALA ABHISHEK</p>
+                <p><strong>Degree:</strong> B.Tech</p>
+                <p><strong>Branch:</strong> CSE</p>
+                <p><strong>Interest:</strong> Web Development</p>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+
+        <h2 class="section-title">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Webpage Structure</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Web Design and Styling</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Web Interactivity</p>
+            </div>
+
+        </div>
+
+    </section>
+
+   
+
+      <!-- Projects Section -->
+    <section id="projects" class="section">
+
+        <h2 class="section-title">My <span>Projects</span></h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <h3>PART TIME JOB SEARCHING</h3>
+                <h4>skillbridge - job protal</h4>
+                <p>
+                 a job portal developed using python and Django    
+                
+                </p>
+                <a href="https://skillbridge-job-portal-rn5w.onrender.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-btn">
+                view project -> </a>
+                                 
+                <span style="color: azure;"> 
+                    <h4>languages&technologies used in this project:-</h4><br>
+                    HTML | CSS | JavaScript | SQLite</span>
+            </div>   
+
+         </section>
+
+           
+            
+
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+
+        <h2 class="section-title">My <span>Education</span></h2>
+
+        <div class="education-card">
+            <h3>Bachelor of Technology</h3>
+            <p>Computer Science and Engineering</p>
+            <p>Currently Pursuing</p>
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+
+        <h2 class="section-title">Contact <span>Me</span></h2>
+
+        <p class="contact-text">
+            Interested in connecting or collaborating?
+            Feel free to send me a message.
+        </p>
+
+        <form id="contactForm">
+
+            <input type="text" id="userName"
+                   placeholder="Your Name" required>
+
+            <input type="email" id="userEmail"
+                   placeholder="Your Email" required>
+
+            <textarea id="message"
+                      placeholder="Your Message"
+                      rows="5" required></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+
+        </form>
+
+    </section>
+       
+
+    <!-- Footer -->
+    <footer>
+        <p>© <span id="year"></span> VADALA ABHISHEK.
+           All Rights Reserved.</p>
+        <p>Designed with ❤️ by Abhishek</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
